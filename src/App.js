@@ -7,6 +7,7 @@ import { supabase, esAdminUser, obtenerSocioDelUsuario } from './lib/supabase';
 import LoginPage from './pages/LoginPage';
 import AdminDashboard from './pages/AdminDashboard';
 import ClienteDashboard from './pages/ClienteDashboard';
+import logo from './assets/logo.png';
 
 // ─── Contexto global de autenticación ─────────────────────
 export const AuthContext = createContext(null);
@@ -59,7 +60,7 @@ export default function App() {
     return (
       <div className="loading-page">
         <div style={{ textAlign: 'center' }}>
-          <div style={{ fontSize: '2.5rem', marginBottom: '1rem' }}>📱</div>
+          <img src={logo} alt="Electromovil Salamanca" style={{ width: 64, height: 64, objectFit: 'contain', marginBottom: '1rem' }} />
           <div className="spinner spinner-dark" style={{ width: 32, height: 32, margin: '0 auto' }}></div>
           <p style={{ marginTop: '1rem', color: 'var(--text-muted)', fontSize: '0.9rem' }}>Cargando EM Social Club...</p>
         </div>

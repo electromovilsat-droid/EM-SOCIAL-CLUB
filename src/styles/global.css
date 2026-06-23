@@ -1,21 +1,21 @@
 /* EM Social Club - Estilos globales */
 /* Paleta corporativa Electromovil */
 :root {
-  --primary: #1a1a2e;        /* Azul oscuro profesional */
-  --primary-light: #16213e;
-  --accent: #e94560;         /* Rojo vibrante */
-  --accent-dark: #c73652;
-  --gold: #f5a623;           /* Dorado para premios */
-  --success: #27ae60;
-  --warning: #f39c12;
-  --danger: #e74c3c;
-  --bg: #f5f7fa;
+  --primary: #000000;         /* Negro corporativo Electromovil */
+  --primary-light: #1a1a1a;   /* Negro suave para hover/superficies */
+  --accent: #c9a227;          /* Dorado apagado corporativo */
+  --accent-dark: #a9871f;     /* Dorado oscuro para hover */
+  --gold: #c9a227;            /* Mismo dorado para premios, unifica marca */
+  --success: #2f7a4d;
+  --warning: #b8860b;
+  --danger: #b03a3a;
+  --bg: #f7f6f3;              /* Fondo gris cálido casi blanco */
   --bg-card: #ffffff;
-  --text: #1a1a2e;
-  --text-muted: #6b7280;
-  --border: #e5e7eb;
-  --shadow: 0 4px 20px rgba(26,26,46,0.08);
-  --shadow-hover: 0 8px 30px rgba(26,26,46,0.15);
+  --text: #000000;
+  --text-muted: #5c5c5c;
+  --border: #e2e0da;
+  --shadow: 0 4px 20px rgba(0,0,0,0.08);
+  --shadow-hover: 0 8px 30px rgba(0,0,0,0.15);
   --radius: 12px;
   --radius-sm: 8px;
   --transition: all 0.2s ease;
@@ -56,12 +56,10 @@ body {
   font-weight: 700;
   letter-spacing: -0.3px;
 }
-.navbar-brand .logo-icon {
-  width: 36px; height: 36px;
-  background: var(--accent);
-  border-radius: 8px;
-  display: flex; align-items: center; justify-content: center;
-  font-size: 1.1rem;
+.navbar-logo {
+  height: 38px;
+  width: auto;
+  object-fit: contain;
 }
 .navbar-actions { display: flex; align-items: center; gap: 0.75rem; }
 .badge-admin {
@@ -285,12 +283,12 @@ tbody td { padding: 0.8rem 1rem; font-size: 0.9rem; }
 .auth-logo {
   text-align: center; margin-bottom: 2rem;
 }
-.auth-logo .logo-circle {
-  width: 72px; height: 72px;
-  background: var(--accent);
-  border-radius: 20px;
-  display: flex; align-items: center; justify-content: center;
-  font-size: 2rem; margin: 0 auto 0.75rem;
+.auth-logo-img {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+  margin: 0 auto 0.75rem;
+  display: block;
 }
 .auth-logo h1 { font-size: 1.5rem; font-weight: 800; color: var(--primary); }
 .auth-logo p { font-size: 0.85rem; color: var(--text-muted); }

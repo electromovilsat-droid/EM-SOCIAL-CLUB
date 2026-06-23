@@ -3,6 +3,7 @@
 // ============================================================
 import React, { useState } from 'react';
 import { supabase } from '../lib/supabase';
+import logo from '../assets/logo.png';
 
 export default function LoginPage() {
   const [tab, setTab] = useState('login');       // 'login' | 'reset'
@@ -36,7 +37,7 @@ export default function LoginPage() {
     <div className="auth-page">
       <div className="auth-card">
         <div className="auth-logo">
-          <div className="logo-circle">📱</div>
+          <img src={logo} alt="Electromovil Salamanca" className="auth-logo-img" />
           <h1>EM Social Club</h1>
           <p>Electromovil Salamanca C.B.</p>
         </div>

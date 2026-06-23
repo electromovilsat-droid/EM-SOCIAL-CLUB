@@ -1,5 +1,6 @@
 // ─── Componente QR y Código de Barras ─────────────────────
 import React, { useEffect, useRef } from 'react';
+import logo from '../../assets/logo.png';
 
 // Genera QR usando la API de QR Server (sin dependencias pesadas)
 export function QRDisplay({ value, size = 200 }) {
@@ -73,27 +74,28 @@ export function TarjetaSocio({ socio }) {
 
   return (
     <div style={{
-      background: 'linear-gradient(135deg, #1a1a2e, #16213e)',
+      background: 'linear-gradient(135deg, #000000, #1a1a1a)',
       borderRadius: 16,
       padding: '1.5rem',
       color: 'white',
       maxWidth: 380,
       margin: '0 auto',
-      boxShadow: '0 8px 32px rgba(0,0,0,0.3)',
+      border: '1px solid #c9a227',
+      boxShadow: '0 8px 32px rgba(0,0,0,0.4)',
     }}>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '1rem' }}>
         <div>
-          <div style={{ fontSize: '0.7rem', color: 'rgba(255,255,255,0.6)', textTransform: 'uppercase', letterSpacing: '1px' }}>
+          <div style={{ fontSize: '0.7rem', color: '#c9a227', textTransform: 'uppercase', letterSpacing: '1px' }}>
             EM Social Club
           </div>
           <div style={{ fontSize: '0.85rem', color: 'rgba(255,255,255,0.9)', fontWeight: 600 }}>
             Electromovil Salamanca
           </div>
         </div>
-        <div style={{ fontSize: '1.5rem' }}>📱</div>
+        <img src={logo} alt="Electromovil" style={{ height: 36, width: 'auto' }} />
       </div>
 
-      <div style={{ fontSize: '1.8rem', fontWeight: 800, letterSpacing: '3px', fontFamily: 'monospace', marginBottom: '0.5rem' }}>
+      <div style={{ fontSize: '1.8rem', fontWeight: 800, letterSpacing: '3px', fontFamily: 'monospace', marginBottom: '0.5rem', color: '#c9a227' }}>
         #{numeroFormateado}
       </div>
       <div style={{ fontSize: '1.1rem', fontWeight: 600, marginBottom: '1.25rem' }}>{socio.nombre}</div>
